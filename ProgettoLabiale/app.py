@@ -1,6 +1,7 @@
 from flask import Flask, request, jsonify, render_template
 import database as db
 
+# Salve voglio controllare che stia andando tutto bene
 app = Flask(__name__)
 
 # Configurazione 
